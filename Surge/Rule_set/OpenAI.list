@@ -34,10 +34,10 @@ DOMAIN-SUFFIX,observeit.net
 DOMAIN-SUFFIX,segment.io
 DOMAIN-KEYWORD,openai
 #Muse
-DOMAIN-SUFFIX,muse.ai,PROXY
-DOMAIN-SUFFIX,museai.com,PROXY
-DOMAIN-SUFFIX,ecto1.ai,PROXY
-DOMAIN-SUFFIX,meta.com,PROXY
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,meta.com
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-ASN,20473,no-resolve
