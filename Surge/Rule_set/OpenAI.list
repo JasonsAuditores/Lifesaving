@@ -32,6 +32,11 @@ DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,observeit.net
 DOMAIN-SUFFIX,segment.io
+#Muse
+DOMAIN-SUFFIX,muse.ai,PROXY
+DOMAIN-SUFFIX,museai.com,PROXY
+DOMAIN-SUFFIX,ecto1.ai,PROXY
+DOMAIN-SUFFIX,meta.com,PROXY
 DOMAIN-KEYWORD,openai
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
